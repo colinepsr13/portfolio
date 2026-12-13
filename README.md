@@ -1,4 +1,4 @@
-# 🎨 Portfolio 2025 · Coline Passerard
+# 🎨 Portfolio 2026 · Coline Passerard
 
 Application web gratuite : projets avec galeries plein écran, filtres, compétences, parcours,
 version français / anglais, installable sur l'écran d'accueil et utilisable hors connexion.
