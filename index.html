@@ -55,12 +55,12 @@ section{padding:56px 0;border-top:1.5px solid var(--line)}
 .sec-head h2{font-size:clamp(40px,8vw,76px)}
 .sec-head p{color:var(--muted);max-width:420px}
 
-.about{display:grid;grid-template-columns:200px 1fr;gap:32px;align-items:start}
-.about img{width:200px;border:1.5px solid var(--ink);filter:grayscale(1)}
+.about{display:grid;grid-template-columns:260px 1fr;gap:40px;align-items:start}
+.about img{width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;object-position:50% 20%;filter:grayscale(1);border-radius:4px}
 .about .lead{font-size:clamp(19px,2.4vw,24px);line-height:1.4;max-width:640px}
 .contact-row{display:flex;flex-wrap:wrap;gap:8px 24px;margin-top:22px;font-size:15px}
 .contact-row a{text-decoration:none;border-bottom:2px solid var(--lime)}
-@media (max-width:640px){.about{grid-template-columns:1fr}.about img{width:150px}}
+@media (max-width:640px){.about{grid-template-columns:1fr;gap:24px}.about img{aspect-ratio:4/5;max-width:420px}}
 
 .cols{display:grid;grid-template-columns:1fr 1fr;gap:40px}
 @media (max-width:760px){.cols{grid-template-columns:1fr}}
@@ -150,7 +150,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
     <div class="sub">
       <span class="tag">_portfolio 2026</span>
       <b data-t="role">Communication &amp; marketing</b>
-      <span>Annemasse (74), France</span>
+      <span>France</span>
     </div>
     <div class="cta">
       <a class="btn solid" href="#work" data-t="see_work">Voir les projets</a>
@@ -169,7 +169,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
           <div class="contact-row">
             <a href="tel:+33651783611">+33 6 51 78 36 11</a>
             <a class="mail-link mail-text" href="#"></a>
-            <span>Annemasse (74), France</span>
+            <span>France</span>
           </div>
         </div>
       </div>
@@ -230,7 +230,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
   </section>
 </main>
 
-<footer><div class="wrap"><span>© Coline Passerard · Portfolio 2026</span><span>Annemasse (74), France</span></div></footer>
+<footer><div class="wrap"><span>© Coline Passerard · Portfolio 2026</span><span>France</span></div></footer>
 
 <dialog id="sheet" aria-labelledby="sheetTitle">
   <div class="sheet">
