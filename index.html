@@ -137,6 +137,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
     <nav>
       <a href="#about" data-t="nav_about">Profil</a>
       <a href="#work" data-t="nav_work">Projets</a>
+      <a href="#work" data-perso data-t="nav_perso">Projet perso</a>
       <a href="#exp" data-t="nav_exp">Parcours</a>
       <a href="#contact" data-t="nav_contact">Contact</a>
     </nav>
@@ -154,6 +155,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
     </div>
     <div class="cta">
       <a class="btn solid" href="#work" data-t="see_work">Voir les projets</a>
+      <a class="btn" href="#work" data-perso data-t="nav_perso">Projet perso</a>
       <a class="btn" href="#contact" data-t="contact_me">Me contacter</a>
       <button class="btn" id="installBtn" hidden data-t="install">Installer l'app</button>
     </div>
@@ -259,9 +261,9 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
 const EMAIL = "coline.psr@outlook.fr";
 
 const T = {
-  fr:{nav_about:"Profil",nav_work:"Projets",nav_exp:"Parcours",nav_contact:"Contact",
+  fr:{nav_perso:"Projet perso",open_app:"Ouvrir l'application ↗",nav_about:"Profil",nav_work:"Projets",nav_exp:"Parcours",nav_contact:"Contact",
     role:"Communication & marketing",see_work:"Voir les projets",contact_me:"Me contacter",install:"Installer l'app",
-    profile:"Profil",projects:"Projets",projects_sub:"14 projets, de l'identité visuelle aux campagnes Meta et au montage vidéo. Touchez un projet pour voir toutes les réalisations.",
+    profile:"Profil",projects:"Projets",projects_sub:"15 projets, de l'identité visuelle aux campagnes Meta et au montage vidéo. Touchez un projet pour voir toutes les réalisations.",
     bio:"Professionnelle et passionnée, forte de plus de 6 ans d'expérience en communication et marketing. J'aime prendre des initiatives, relever de nouveaux défis et apprendre. Je maîtrise la création de contenu numérique et la stratégie de communication, et je possède une grande capacité d'adaptation pour développer des solutions innovantes.",
     skills:"Compétences",software:"Logiciels",languages:"Langues",education:"Formation",
     edu1:"Baccalauréat Artisanat, Métiers d'Art et Communication Visuelle",edu2:"BTS Communication",permit:"Permis B (véhiculée) · Permis G frontalier",
@@ -270,9 +272,9 @@ const T = {
     photos:"réalisations",copied:"Lien copié",
     ios_install:"Pour installer : bouton Partager ⬆️ puis « Sur l'écran d'accueil »",
     fr:"Français",en:"Anglais"},
-  en:{nav_about:"Profile",nav_work:"Work",nav_exp:"Experience",nav_contact:"Contact",
+  en:{nav_perso:"Personal project",open_app:"Open the app ↗",nav_about:"Profile",nav_work:"Work",nav_exp:"Experience",nav_contact:"Contact",
     role:"Communication & marketing",see_work:"See my work",contact_me:"Contact me",install:"Install the app",
-    profile:"Profile",projects:"Work",projects_sub:"14 projects, from brand identity to Meta campaigns and video editing. Tap a project to see everything.",
+    profile:"Profile",projects:"Work",projects_sub:"15 projects, from brand identity to Meta campaigns and video editing. Tap a project to see everything.",
     bio:"Passionate professional with over 6 years of experience in communication and marketing. I enjoy taking initiative, embracing new challenges and learning. Skilled in digital content creation and communication strategy, with a strong ability to adapt and develop innovative solutions.",
     skills:"Skills",software:"Software",languages:"Languages",education:"Education",
     edu1:"Baccalaureate in Arts, Crafts and Visual Communication",edu2:"Advanced Technician's Certificate (BTS) in Communication",permit:"Driving licence (own car) · Swiss cross-border permit G",
@@ -284,6 +286,7 @@ const T = {
 };
 
 const CATS = {
+  perso:{fr:"Projet perso",en:"Personal project"},
   brand:{fr:"Identité visuelle",en:"Branding"},
   print:{fr:"Print",en:"Print"},
   digital:{fr:"Web & digital",en:"Web & digital"},
@@ -294,6 +297,10 @@ const CATS = {
 
 const C = (fr,en)=>({fr,en});
 const PROJECTS = [
+ {id:"missparty",name:"Miss Party",place:C("Projet perso","Personal project"),year:2026,cats:["perso","digital"],cover:"missparty-1",link:"https://colinepsr13.github.io/MissPartybyColine/",
+  what:C("Conception et développement d'une application web","Design and development of a web app"),
+  desc:C("Mon application pour suivre l'élection de Miss France 2027 entre copines, même à distance : salons privés avec code d'invitation, notes de 1 à 10 sur la tenue, le maquillage, la danse et le discours, classements en direct, chat et palmarès. Direction artistique, parcours utilisateur et contenus imaginés par moi, développement réalisé avec l'IA Claude. Gratuite et installable sur iPhone.","My app to follow the Miss France 2027 pageant with friends, even remotely: private rooms with an invite code, scores from 1 to 10 for outfit, make-up, dance and speech, live rankings, chat and winners' history. I created the art direction, user journey and content; development done with the AI assistant Claude. Free and installable on iPhone."),
+  imgs:[["missparty-1",C("Présentation de l'application","App overview")],["missparty-2",C("Présentation au premier lancement","First-launch introduction")],["missparty-3",C("Comment ça marche : solo ou entre copines","How it works: solo or with friends")],["missparty-4",C("Accueil","Home screen")],["missparty-5",C("Les 31 candidates","The 31 contestants")],["missparty-6",C("Fiche candidate et notation","Contestant page and scoring")],["missparty-7",C("Classement et prix du salon","Rankings and room awards")],["missparty-8",C("Chat du salon","Room chat")],["missparty-9",C("Palmarès Miss France","Miss France winners")]]},
  {id:"sense",name:"Sense Properties",place:"Dubaï",year:"2025/2026",cats:["social","video","print"],cover:"sense-2",
   what:C("Supports print et digitaux, stratégie de communication","Print and digital materials, communication strategy"),
   desc:C("Cabinet de conseil en immobilier aux Émirats, l'une des 5 agences de SenseGroup : gestion d'Instagram, montage vidéo (DaVinci, CapCut), supports pour les agents, trophées et shooting photo.","Real estate advisory firm in the Emirates, one of SenseGroup's 5 agencies: Instagram management, video editing (DaVinci, CapCut), materials for agents, awards and photo shoot."),
@@ -396,7 +403,7 @@ function render(){
     <button class="card" data-i="${i}" ${filter!=="all"&&!p.cats.includes(filter)?"hidden":""}>
       <div class="cover"><img src="img/${p.cover}.jpg" alt="" loading="lazy"></div>
       <div class="meta"><h3>${esc(p.name)}</h3>
-        <div class="place">_${esc(p.place)}, ${p.year} · ${p.imgs.length} ${T[lang].photos}</div>
+        <div class="place">_${esc(tr(p.place))}, ${p.year} · ${p.imgs.length} ${T[lang].photos}</div>
         <div class="what">${esc(p.what[lang])}</div></div>
     </button>`).join("");
 
@@ -412,8 +419,9 @@ function fillSheet(){
   const p = PROJECTS[curProj];
   $("#sheetBody").innerHTML = `
     <h2 id="sheetTitle">${esc(p.name)}</h2>
-    <div class="info"><span class="place">_${esc(p.place)}, ${p.year}</span><span>${esc(p.what[lang])}</span></div>
+    <div class="info"><span class="place">_${esc(tr(p.place))}, ${p.year}</span><span>${esc(p.what[lang])}</span></div>
     <p class="desc">${esc(p.desc[lang])}</p>
+    ${p.link ? `<p style="margin:-10px 0 28px"><a class="btn solid" href="${p.link}" target="_blank" rel="noopener">${T[lang].open_app}</a></p>` : ""}
     <div class="gallery">${p.imgs.map(([src,cap],j)=>`
       <figure data-j="${j}"><div class="ph"><img src="img/${src}.jpg" alt="${esc(cap[lang])}" loading="lazy"></div>
       <figcaption>${esc(cap[lang])}</figcaption></figure>`).join("")}</div>`;
@@ -454,6 +462,7 @@ const lbOpen = () => $("#lb").classList.contains("open");
 function toast(msg){ const t=$("#toast"); t.textContent=msg; t.classList.add("show"); clearTimeout(toast._t); toast._t=setTimeout(()=>t.classList.remove("show"),3500); }
 
 $("#langBtn").onclick = () => { lang = lang==="fr"?"en":"fr"; localStorage.setItem("lang",lang); render(); };
+document.querySelectorAll("[data-perso]").forEach(a => a.addEventListener("click", () => { filter = "perso"; render(); }));
 $("#filters").onclick = e => { const b=e.target.closest(".chip"); if(!b) return; filter=b.dataset.f; render(); };
 $("#grid").onclick = e => { const c=e.target.closest(".card"); if(c) openProj(+c.dataset.i); };
 $("#closeSheet").onclick = () => closeProj();
